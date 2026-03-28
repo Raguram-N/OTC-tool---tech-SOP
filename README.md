@@ -1,11 +1,11 @@
-# Technical SOP: AI-Powered Contract Analysis System
+# OTC review tool - Technical SOP
 
 ## 1. Overview
 This Standard Operating Procedure (SOP) outlines the technical workflow for the Legal Clause Extraction and Risk Validation engine. The system leverages **Harvey AI** and a custom **Rule Engine** to transform raw legal documents into actionable risk dashboards.
 
 ## 2. System Architecture
 The system follows a modular "Sandwich" architecture:
-* **Frontend:** Handles secure document ingestion and final risk visualization.
+* **Frontend:** Handles document ingestion and final risk visualization.
 * **Backend System:** Contains the core intelligence, processing, and validation logic.
 
 > **[VIEW SYSTEM FLOWCHART HERE](https://github.com/Raguram-N/OTC-tool---Tech-flow/blob/main/README.md)**
@@ -37,4 +37,4 @@ The system follows a modular "Sandwich" architecture:
 * **Policy Updates:** Rule Engine logic should be audited quarterly to reflect changing legal requirements.
 
 ---
-*Technical SOP | Version 1.0.0 | 2026*
+*Technical SOP | March 2026 | Raguram narayanaswamy*
